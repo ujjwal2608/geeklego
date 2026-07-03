@@ -1,0 +1,11 @@
+/* =============================================================================
+   geeklego v2 — design system entrypoint (2-tier)
+   Import order matters:
+     - fonts FIRST: its remote @import(s) must precede @import "tailwindcss" (pulled in
+       by primitives.css) or the Tailwind v4 build strips them from dist/geeklego.css.
+     - then primitives (pulls in Tailwind + registers the @theme palette),
+     - then semantics (aliases + utility registration), then themes.
+   ============================================================================= */
+@import "./primitives.css";
+@import "./semantics.css";
+@import "./themes/dark.css";

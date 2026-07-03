@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "geeklego",
+    "slug": "geeklego",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    }
+  },
+  "name": "geeklego"
+}

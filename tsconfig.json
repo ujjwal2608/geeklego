@@ -2,7 +2,11 @@
   "compilerOptions": {
     "target": "ES2022",
     "useDefineForClassFields": true,
-    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
     "module": "ESNext",
     "skipLibCheck": true,
     "moduleResolution": "bundler",
@@ -12,5 +16,14 @@
     "jsx": "react-jsx",
     "strict": true
   },
-  "include": ["app", "components", "stories", "utils", "design-system", "scripts"]
+  "include": [
+    "app",
+    "components",
+    "stories",
+    "utils",
+    "design-system",
+    "scripts",
+    "nativewind-env.d.ts"
+  ],
+  "extends": "expo/tsconfig.base"
 }

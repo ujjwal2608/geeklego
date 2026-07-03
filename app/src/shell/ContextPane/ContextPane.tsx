@@ -135,6 +135,7 @@ export function ContextPane({ tokens, onSelectToken }: ContextPaneProps) {
   // scrolls independently below it.
   return (
     <main className="ed-context-pane">
+      <div>hello</div>
       <PreviewBand />
       <div className="ed-context-pane__body">{body}</div>
     </main>

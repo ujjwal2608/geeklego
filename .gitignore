@@ -86,3 +86,5 @@ geeklego-blog-post.md
 
 # Private research docs (decoupled from architecture — local-only)
 docs/
+
+*storybook.log
