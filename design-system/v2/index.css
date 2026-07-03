@@ -7,7 +7,7 @@
      - then semantics (aliases + utility registration), then themes.
    Do NOT move fonts.css below primitives.css — webfonts would silently stop shipping.
    ============================================================================= */
-@import "./fonts.css";
+/* @import "./fonts.css"; */
 @import "./primitives.css";
 @import "./semantics.css";
 @import "./themes/dark.css";

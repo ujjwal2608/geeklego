@@ -208,17 +208,17 @@
   --color-neutral-950:         #08E004;
 
   /* Brand */
-  --color-brand-50:            oklch(97% 0.015 29.234);
-  --color-brand-100:           oklch(95.733% 0.021 29.234);
-  --color-brand-200:           oklch(90.417% 0.05 29.234);
-  --color-brand-300:           oklch(82.836% 0.096 29.234);
-  --color-brand-400:           oklch(73.538% 0.162 29.234);
-  --color-brand-500:           #0047FF;
-  --color-brand-600:           oklch(58.051% 0.237 29.234);
-  --color-brand-700:           oklch(49.375% 0.184 29.234);
-  --color-brand-800:           oklch(38.14% 0.121 29.234);
-  --color-brand-900:           oklch(24.835% 0.067 29.234);
-  --color-brand-950:           oklch(17.5% 0.047 29.234);
+  --color-brand-50:            oklch(97% 0.015 13.177);
+  --color-brand-100:           oklch(95.766% 0.021 13.177);
+  --color-brand-200:           oklch(90.589% 0.049 13.177);
+  --color-brand-300:           oklch(83.206% 0.094 13.177);
+  --color-brand-400:           oklch(74.15% 0.16 13.177);
+  --color-brand-500:           oklch(63.687% 0.255 13.177);
+  --color-brand-600:           oklch(58.849% 0.234 13.177);
+  --color-brand-700:           oklch(50.002% 0.182 13.177);
+  --color-brand-800:           oklch(38.546% 0.12 13.177);
+  --color-brand-900:           oklch(24.98% 0.066 13.177);
+  --color-brand-950:           oklch(17.5% 0.046 13.177);
 
   /* Accent */
   --color-accent-50:           oklch(97.962% 0.016 73.684);
@@ -502,17 +502,17 @@
   --color-neutral-950:         #08E004;
 
   /* Brand */
-  --color-brand-50:            oklch(97% 0.015 29.234);
-  --color-brand-100:           oklch(95.733% 0.021 29.234);
-  --color-brand-200:           oklch(90.417% 0.05 29.234);
-  --color-brand-300:           oklch(82.836% 0.096 29.234);
-  --color-brand-400:           oklch(73.538% 0.162 29.234);
-  --color-brand-500:           #0047FF;
-  --color-brand-600:           oklch(58.051% 0.237 29.234);
-  --color-brand-700:           oklch(49.375% 0.184 29.234);
-  --color-brand-800:           oklch(38.14% 0.121 29.234);
-  --color-brand-900:           oklch(24.835% 0.067 29.234);
-  --color-brand-950:           oklch(17.5% 0.047 29.234);
+  --color-brand-50:            oklch(97% 0.015 13.177);
+  --color-brand-100:           oklch(95.766% 0.021 13.177);
+  --color-brand-200:           oklch(90.589% 0.049 13.177);
+  --color-brand-300:           oklch(83.206% 0.094 13.177);
+  --color-brand-400:           oklch(74.15% 0.16 13.177);
+  --color-brand-500:           oklch(63.687% 0.255 13.177);
+  --color-brand-600:           oklch(58.849% 0.234 13.177);
+  --color-brand-700:           oklch(50.002% 0.182 13.177);
+  --color-brand-800:           oklch(38.546% 0.12 13.177);
+  --color-brand-900:           oklch(24.98% 0.066 13.177);
+  --color-brand-950:           oklch(17.5% 0.046 13.177);
 
   /* Accent */
   --color-accent-50:           oklch(97.962% 0.016 73.684);
