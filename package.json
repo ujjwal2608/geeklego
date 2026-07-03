@@ -114,6 +114,7 @@
   },
   "dependencies": {
     "@babel/core": "^7.29.0",
+    "@expo/html-elements": "^57.0.0",
     "@gluestack-ui/core": "^5.0.15",
     "@gluestack-ui/utils": "^5.0.6",
     "@gorhom/bottom-sheet": "^5.2.14",
@@ -155,6 +156,7 @@
     "cmdk": "^1.1.1",
     "embla-carousel-react": "^8.6.0",
     "input-otp": "^1.4.2",
+    "lucide-react-native": "^1.23.0",
     "nativewind": "^5.0.0-preview.2",
     "react-day-picker": "^10.0.1",
     "react-hook-form": "^7.80.0",
