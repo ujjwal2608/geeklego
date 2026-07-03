@@ -169,6 +169,7 @@ function tokenApiPlugin(): Plugin {
               fs.writeFile(V2_SEMANTICS, out.semantics, 'utf-8'),
               fs.writeFile(V2_DARK, out.dark, 'utf-8'),
               fs.writeFile(V2_FONTS, out.fonts, 'utf-8'),
+              fs.appendFile(path.join(V2_DIR, 'native.css'), `\n/* HMR trigger ${Date.now()} */\n`, 'utf-8'),
             ]);
             if (server.hot) server.hot.send('geeklego:tokens-updated', {});
             res.setHeader('Content-Type', 'application/json');

@@ -1,6 +1,6 @@
 import type { Preview } from '@storybook/react-native';
 import { GluestackUIProvider } from '../components/ui/gluestack-ui-provider';
-import '../design-system/v2/index.css';
+import '../design-system/v2/native.css';
 
 const preview: Preview = {
   decorators: [
